@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Study Planner</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">STUDENT WORKSPACE</p>
+        <h1>Study Planner</h1>
+        <p class="subtitle">Track your study tasks, priorities and deadlines.</p>
+      </div>
+      <button id="add-task" class="primary" type="button">+ New task</button>
+    </header>
+    <section class="stats" aria-label="Task statistics">
+      <div class="stat"><span>Total tasks</span><strong id="stat-total">—</strong></div>
+      <div class="stat"><span>In progress</span><strong id="stat-progress">—</strong></div>
+      <div class="stat"><span>Completed</span><strong id="stat-completed">—</strong></div>
+    </section>
+    <section class="panel">
+      <div class="section-heading"><h2>Task library</h2><span id="result-count"></span></div>
+      <form id="filters" class="filters">
+        <label>Search<input name="search" type="search" placeholder="Title or subject"></label>
+        <label>Subject<select name="subject"><option value="">All subjects</option></select></label>
+        <label>Sort by<select name="sort">
+          <option value="dueDate">Due date</option><option value="priority">Priority</option>
+          <option value="title">Title</option><option value="subject">Subject</option>
+        </select></label>
+        <label>Order<select name="order"><option value="asc">Ascending</option><option value="desc">Descending</option></select></label>
+        <label>Per page<select name="limit"><option>5</option><option selected>10</option><option>20</option></select></label>
+        <button id="reset" type="reset" class="secondary">Reset</button>
+      </form>
+      <p id="notice" role="status" hidden></p>
+      <div id="task-list" aria-live="polite"></div>
+      <nav class="pagination" aria-label="Task pages">
+        <button id="previous" class="secondary" type="button">Previous</button>
+        <span id="page-label"></span>
+        <button id="next" class="secondary" type="button">Next</button>
+      </nav>
+    </section>
+  </main>
+  <dialog id="editor">
+    <form id="task-form">
+      <div class="section-heading"><h2 id="editor-title">New task</h2><button type="button" id="close-editor" class="secondary">Close</button></div>
+      <label>Title<input name="title" required minlength="2" maxlength="200"></label>
+      <label>Subject<input name="subject" required maxlength="100"></label>
+      <label>Priority<input name="priority" type="number" min="1" max="5" value="3" required></label>
+      <label>Due date<input name="dueDate" type="date" required></label>
+      <label class="check"><input name="completed" type="checkbox"> Completed</label>
+      <p id="form-error" role="alert" hidden></p>
+      <div class="actions">
+        <button class="primary" type="submit">Save task</button>
+        <button class="secondary" type="button" id="save-patch" hidden>Save changes with PATCH</button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="details">
+    <div class="section-heading"><h2>Task details</h2><button type="button" id="close-details" class="secondary">Close</button></div>
+    <dl id="detail-fields"></dl>
+  </dialog>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

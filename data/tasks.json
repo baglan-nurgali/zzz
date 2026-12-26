@@ -1,0 +1,162 @@
+[
+  {
+    "id": "1",
+    "title": "Write SQL join and aggregate queries",
+    "subject": "Databases",
+    "priority": 3,
+    "completed": false,
+    "dueDate": "2026-12-18"
+  },
+  {
+    "id": "2",
+    "title": "Practice BFS and DFS graph traversal",
+    "subject": "Algorithms",
+    "priority": 4,
+    "completed": true,
+    "dueDate": "2026-12-15"
+  },
+  {
+    "id": "3",
+    "title": "Configure Linux virtual machine in VirtualBox",
+    "subject": "Operating Systems",
+    "priority": 2,
+    "completed": true,
+    "dueDate": "2026-12-12"
+  },
+  {
+    "id": "4",
+    "title": "Review system calls and process scheduling",
+    "subject": "Operating Systems",
+    "priority": 5,
+    "completed": false,
+    "dueDate": "2026-12-20"
+  },
+  {
+    "id": "5",
+    "title": "Solve array and hash map problems",
+    "subject": "Algorithms",
+    "priority": 4,
+    "completed": false,
+    "dueDate": "2026-12-19"
+  },
+  {
+    "id": "6",
+    "title": "Normalize database schema to 3NF",
+    "subject": "Databases",
+    "priority": 3,
+    "completed": false,
+    "dueDate": "2026-12-21"
+  },
+  {
+    "id": "7",
+    "title": "Build responsive form with HTML and CSS",
+    "subject": "Web Technologies",
+    "priority": 2,
+    "completed": true,
+    "dueDate": "2026-12-10"
+  },
+  {
+    "id": "8",
+    "title": "Prepare notes on HTTP status codes",
+    "subject": "Web Technologies",
+    "priority": 3,
+    "completed": false,
+    "dueDate": "2026-12-22"
+  },
+  {
+    "id": "9",
+    "title": "Implement merge sort and measure runtime",
+    "subject": "Algorithms",
+    "priority": 4,
+    "completed": false,
+    "dueDate": "2026-12-24"
+  },
+  {
+    "id": "10",
+    "title": "Compare dynamic programming recurrences",
+    "subject": "Algorithms",
+    "priority": 5,
+    "completed": false,
+    "dueDate": "2026-12-27"
+  },
+  {
+    "id": "11",
+    "title": "Practice SQL window functions",
+    "subject": "Databases",
+    "priority": 4,
+    "completed": false,
+    "dueDate": "2026-12-26"
+  },
+  {
+    "id": "12",
+    "title": "Draw an entity relationship diagram",
+    "subject": "Databases",
+    "priority": 2,
+    "completed": true,
+    "dueDate": "2026-12-17"
+  },
+  {
+    "id": "13",
+    "title": "Review transaction isolation levels",
+    "subject": "Databases",
+    "priority": 5,
+    "completed": false,
+    "dueDate": "2026-12-29"
+  },
+  {
+    "id": "14",
+    "title": "Compare paging and segmentation",
+    "subject": "Operating Systems",
+    "priority": 3,
+    "completed": false,
+    "dueDate": "2026-12-25"
+  },
+  {
+    "id": "15",
+    "title": "Practice thread synchronization exercises",
+    "subject": "Operating Systems",
+    "priority": 4,
+    "completed": false,
+    "dueDate": "2026-12-28"
+  },
+  {
+    "id": "16",
+    "title": "Summarize file system structures",
+    "subject": "Operating Systems",
+    "priority": 2,
+    "completed": true,
+    "dueDate": "2026-12-16"
+  },
+  {
+    "id": "17",
+    "title": "Build a form with DOM event listeners",
+    "subject": "Web Technologies",
+    "priority": 4,
+    "completed": false,
+    "dueDate": "2026-12-27"
+  },
+  {
+    "id": "18",
+    "title": "Practice async functions and promises",
+    "subject": "Web Technologies",
+    "priority": 5,
+    "completed": false,
+    "dueDate": "2026-12-30"
+  },
+  {
+    "id": "19",
+    "title": "Write notes on CSS grid layouts",
+    "subject": "Web Technologies",
+    "priority": 2,
+    "completed": true,
+    "dueDate": "2026-12-19"
+  },
+  {
+    "id": "20",
+    "title": "Review REST resource conventions",
+    "subject": "Web Technologies",
+    "priority": 3,
+    "completed": false,
+    "dueDate": "2026-12-31"
+  }
+]

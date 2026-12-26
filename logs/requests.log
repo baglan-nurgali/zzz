@@ -1,0 +1,8 @@
+[2026-12-23T07:18:11.162Z] GET / 200 85ms eadda98d-4d35-4caf-b97b-570c53ab683f
+[2026-12-23T07:18:11.430Z] GET /style.css 200 46ms effc1523-c18d-42c1-a4c1-550db18d121a
+[2026-12-23T07:18:11.443Z] GET /app.js 200 31ms ff487657-f485-4e85-be59-8315049efa2f
+[2026-12-23T07:18:11.705Z] GET /api/tasks/stats 200 77ms 4b875bb5-0d6b-4ff7-bf76-1ab0e7b32bad
+[2026-12-23T07:18:11.842Z] GET /api/tasks?sort=dueDate&order=asc&limit=10&page=1 200 9ms a6d3cfdc-2dd9-424b-8d37-fdac33001c56
+[2026-12-23T07:18:14.135Z] GET /api/tasks?sort=dueDate&order=asc&limit=10&page=1 304 9ms d03bc493-6a47-4883-9d0b-e0d508774d49
+[2026-12-23T07:18:40.140Z] GET /api/tasks/7 200 6ms 075dc72f-8cbb-435b-8a4a-90aaaabe017a
+[2026-12-23T07:18:47.550Z] GET /api/tasks?sort=dueDate&order=asc&limit=10&page=2 200 6ms b2bcee6f-cdf8-45fc-8635-458bc31eaeb7
